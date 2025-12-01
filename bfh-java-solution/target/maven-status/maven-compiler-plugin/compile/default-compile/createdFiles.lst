@@ -1,0 +1,6 @@
+com\example\bajaj\dto\FinalQueryRequest.class
+com\example\bajaj\dto\GenerateWebhookResponse.class
+com\example\bajaj\service\QualifierService.class
+com\example\bajaj\dto\GenerateWebhookRequest.class
+com\example\bajaj\config\WebClientConfig.class
+com\example\bajaj\BajajQualifierApplication.class
